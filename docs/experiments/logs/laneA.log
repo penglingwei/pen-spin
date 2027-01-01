@@ -1,0 +1,61 @@
+cells: 5: base:hand-5, thick-base:hand-5, thick-adj:hand-2, base:hand-2, base:hand-4
+base:hand-5 resume from stage=global full={'passed': 68, 'total': 128, 'score': 7153.3, 'turns': 2577.2}
+  S3 phase start: {'passed': 68, 'total': 128, 'score': 7153.3, 'turns': 2577.2}
+  S3 round0: limiting phase/trim to 6/37 sub-buckets (earliest fails)
+  S3 round0: 60 fails in 6 sub-buckets
+  S3 round0: applied 3 offsets -> {'passed': 71, 'total': 128, 'score': 7446.4, 'turns': 2664.5} (96.7s)
+  S3 done full={'passed': 71, 'total': 128, 'score': 7446.4, 'turns': 2664.5} (160.7s)
+base:hand-5 stage phase done: {'passed': 71, 'total': 128, 'score': 7446.4, 'turns': 2664.5} (212.8s)
+  S4 round0: limiting phase/trim to 6/37 sub-buckets (earliest fails)
+  S4 trims round0: 57 fails in 6 sub-buckets
+  S4 round0: changed 2 subs -> {'passed': 74, 'total': 128, 'score': 7728.9, 'turns': 2740.1} (122.5s)
+  S4 done full={'passed': 74, 'total': 128, 'score': 7728.9, 'turns': 2740.1} (185.5s)
+base:hand-5 stage trim done: {'passed': 74, 'total': 128, 'score': 7728.9, 'turns': 2740.1} (398.4s)
+thick-base:hand-5 resume from stage=global full={'passed': 68, 'total': 128, 'score': 6864.9, 'turns': 1313.2}
+  S3 phase start: {'passed': 68, 'total': 128, 'score': 6864.9, 'turns': 1313.2}
+  S3 round0: limiting phase/trim to 6/34 sub-buckets (earliest fails)
+  S3 round0: 60 fails in 6 sub-buckets
+  S3 round0: applied 5 offsets -> {'passed': 74, 'total': 128, 'score': 7464.2, 'turns': 1424.8} (147.7s)
+  S3 done full={'passed': 74, 'total': 128, 'score': 7464.2, 'turns': 1424.8} (210.9s)
+thick-base:hand-5 stage phase done: {'passed': 74, 'total': 128, 'score': 7464.2, 'turns': 1424.8} (270.4s)
+  S4 round0: limiting phase/trim to 6/30 sub-buckets (earliest fails)
+  S4 trims round0: 54 fails in 6 sub-buckets
+  S4 round0: changed 4 subs -> {'passed': 78, 'total': 128, 'score': 7863.2, 'turns': 1497.5} (141.1s)
+  S4 done full={'passed': 78, 'total': 128, 'score': 7863.2, 'turns': 1497.5} (209.4s)
+thick-base:hand-5 stage trim done: {'passed': 78, 'total': 128, 'score': 7863.2, 'turns': 1497.5} (479.9s)
+thick-adj:hand-2 resume from stage=global full={'passed': 66, 'total': 128, 'score': 6634.4, 'turns': 1022.3}
+  S3 phase start: {'passed': 66, 'total': 128, 'score': 6634.4, 'turns': 1022.3}
+  S3 round0: limiting phase/trim to 6/37 sub-buckets (earliest fails)
+  S3 round0: 62 fails in 6 sub-buckets
+  S3 round0: applied 5 offsets -> {'passed': 72, 'total': 128, 'score': 7229.8, 'turns': 1115.0} (132.5s)
+  S3 done full={'passed': 72, 'total': 128, 'score': 7229.8, 'turns': 1115.0} (188.6s)
+thick-adj:hand-2 stage phase done: {'passed': 72, 'total': 128, 'score': 7229.8, 'turns': 1115.0} (245.9s)
+  S4 round0: limiting phase/trim to 6/34 sub-buckets (earliest fails)
+  S4 trims round0: 56 fails in 6 sub-buckets
+  S4 round0: changed 3 subs -> {'passed': 76, 'total': 128, 'score': 7629.1, 'turns': 1175.7} (134.6s)
+  S4 done full={'passed': 76, 'total': 128, 'score': 7629.1, 'turns': 1175.7} (194.8s)
+thick-adj:hand-2 stage trim done: {'passed': 76, 'total': 128, 'score': 7629.1, 'turns': 1175.7} (440.8s)
+base:hand-2 resume from stage=global full={'passed': 48, 'total': 128, 'score': 5183.4, 'turns': 1862.0}
+  S3 phase start: {'passed': 48, 'total': 128, 'score': 5240.6, 'turns': 1927.9}
+  S3 round0: limiting phase/trim to 6/44 sub-buckets (earliest fails)
+  S3 round0: 80 fails in 6 sub-buckets
+  S3 round0: applied 3 offsets -> {'passed': 53, 'total': 128, 'score': 5723.1, 'turns': 2033.9} (115.3s)
+  S3 done full={'passed': 53, 'total': 128, 'score': 5723.1, 'turns': 2033.9} (177.7s)
+base:hand-2 stage phase done: {'passed': 53, 'total': 128, 'score': 5723.1, 'turns': 2033.9} (228.0s)
+  S4 round0: limiting phase/trim to 6/42 sub-buckets (earliest fails)
+  S4 trims round0: 75 fails in 6 sub-buckets
+  S4 round0: changed 3 subs -> {'passed': 56, 'total': 128, 'score': 6043.4, 'turns': 2153.4} (121.5s)
+  S4 done full={'passed': 56, 'total': 128, 'score': 6043.4, 'turns': 2153.4} (173.3s)
+base:hand-2 stage trim done: {'passed': 56, 'total': 128, 'score': 6043.4, 'turns': 2153.4} (401.4s)
+base:hand-4 resume from stage=global full={'passed': 15, 'total': 128, 'score': 1843.6, 'turns': 429.5}
+  S3 phase start: {'passed': 15, 'total': 128, 'score': 1843.6, 'turns': 429.5}
+  S3 round0: limiting phase/trim to 6/57 sub-buckets (earliest fails)
+  S3 round0: 113 fails in 6 sub-buckets
+  S3 round0: applied 3 offsets -> {'passed': 18, 'total': 128, 'score': 2154.0, 'turns': 475.4} (78.5s)
+  S3 done full={'passed': 18, 'total': 128, 'score': 2154.0, 'turns': 475.4} (99.2s)
+base:hand-4 stage phase done: {'passed': 18, 'total': 128, 'score': 2154.0, 'turns': 475.4} (123.1s)
+  S4 round0: limiting phase/trim to 6/57 sub-buckets (earliest fails)
+  S4 trims round0: 110 fails in 6 sub-buckets
+  S4 round0: changed 4 subs -> {'passed': 22, 'total': 128, 'score': 2524.6, 'turns': 504.8} (61.3s)
+  S4 done full={'passed': 22, 'total': 128, 'score': 2524.6, 'turns': 504.8} (80.7s)
+base:hand-4 stage trim done: {'passed': 22, 'total': 128, 'score': 2524.6, 'turns': 504.8} (203.9s)

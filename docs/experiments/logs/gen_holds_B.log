@@ -1,0 +1,7 @@
+base:hand-4 cur=14 h6=0 h10=0 h12=10 h14=13
+thick-base:hand-1 cur=14 h6=4 h10=32 h12=35 h14=41
+thick-base:hand-4 cur=12 h6=1 h10=2 h12=33 h14=11
+thick-base:hand-5 cur=10 h6=21 h10=82 h12=73 h14=65
+thick-adj:hand-1 cur=14 h6=24 h10=42 h12=47 h14=53
+thick-adj:hand-4 cur=14 h6=0 h10=3 h12=13 h14=9
+thick-adj:hand-5 cur=6 h6=58 h10=83 h12=76 h14=64

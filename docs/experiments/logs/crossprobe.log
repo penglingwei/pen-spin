@@ -1,0 +1,4 @@
+h1 on hand-3: {'passed': 0, 'total': 128, 'score': 57.4, 'turns': 33.5} top seeds=[(845333, 0.9, False), (845293, 0.9, False), (845357, 0.8, False), (845277, 0.8, False), (845319, 0.7, False)] (3.4s)
+h1 on hand-4: {'passed': 0, 'total': 128, 'score': 74.7, 'turns': 58.4} top seeds=[(845263, 2.6, False), (845313, 1.9, False), (845298, 1.9, False), (845305, 1.8, False), (845264, 1.3, False)] (1.0s)
+h2 on hand-3: {'passed': 0, 'total': 128, 'score': 41.9, 'turns': 30.5} top seeds=[(845296, 0.8, False), (845340, 0.7, False), (845304, 0.7, False), (845341, 0.7, False), (845356, 0.7, False)] (1.6s)
+h2 on hand-4: {'passed': 0, 'total': 128, 'score': 73.7, 'turns': 59.6} top seeds=[(845344, 1.3, False), (845286, 1.2, False), (845324, 1.1, False), (845354, 1.1, False), (845251, 1.0, False)] (1.4s)

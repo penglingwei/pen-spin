@@ -1,0 +1,74 @@
+[
+  {
+    "id": "base",
+    "script": "365b.py",
+    "handScripts": {
+      "hand-1": "365b-hand1.py",
+      "hand-2": "365b-hand2.py",
+      "hand-4": "365b-hand4.py",
+      "hand-5": "365b-hand5.py"
+    },
+    "thick": false,
+    "penDiameterMm": 16,
+    "shortLabel": {
+      "zh": "原版 · 16 mm 笔",
+      "en": "Original · 16 mm pen"
+    },
+    "policyLabel": {
+      "zh": "原版 365 B 脚本（365b.py）",
+      "en": "Original 365 B script (365b.py)"
+    },
+    "penLabel": {
+      "zh": "230 × 16 mm 笔",
+      "en": "230 × 16 mm pen"
+    }
+  },
+  {
+    "id": "thick-base",
+    "script": "365b.py",
+    "thick": true,
+    "penDiameterMm": 17.6,
+    "shortLabel": {
+      "zh": "原版 · 17.6 mm 粗笔",
+      "en": "Original · 17.6 mm thick pen"
+    },
+    "policyLabel": {
+      "zh": "原版 365 B 脚本（365b.py）",
+      "en": "Original 365 B script (365b.py)"
+    },
+    "penLabel": {
+      "zh": "230 × 17.6 mm 粗笔",
+      "en": "230 × 17.6 mm thick pen"
+    },
+    "handScripts": {
+      "hand-1": "365b-thick-base-hand1.py",
+      "hand-2": "365b-thick-base-hand2.py",
+      "hand-4": "365b-thick-base-hand4.py",
+      "hand-5": "365b-thick-base-hand5.py"
+    }
+  },
+  {
+    "id": "thick-adj",
+    "script": "365b-thick.py",
+    "thick": true,
+    "penDiameterMm": 17.6,
+    "shortLabel": {
+      "zh": "调整版 · 17.6 mm 粗笔",
+      "en": "Adjusted · 17.6 mm thick pen"
+    },
+    "policyLabel": {
+      "zh": "粗笔调整版 365 B 脚本（365b-thick.py）",
+      "en": "Thick-pen adjusted 365 B script (365b-thick.py)"
+    },
+    "penLabel": {
+      "zh": "230 × 17.6 mm 粗笔",
+      "en": "230 × 17.6 mm thick pen"
+    },
+    "handScripts": {
+      "hand-1": "365b-thick-adj-hand1.py",
+      "hand-2": "365b-thick-adj-hand2.py",
+      "hand-4": "365b-thick-adj-hand4.py",
+      "hand-5": "365b-thick-adj-hand5.py"
+    }
+  }
+]

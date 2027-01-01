@@ -1,0 +1,9 @@
+probe_top: [(0, 19.8, 'h6_k0.97_h2'), (0, 12.9, 'h6_k0.97_id'), (0, 12.2, 'h5_k1.1_h5'), (0, 11.5, 'h6_k0.9_h5'), (0, 11.5, 'h6_k0.94_h1'), (0, 11.4, 'h6_k1.0_id'), (0, 11.3, 'h6_k1.03_id'), (0, 11.2, 'h6_k1.0_h2'), (0, 11.2, 'h6_k0.94_h5'), (0, 11.0, 'h6_k1.06_h1')] (25.4s)
+  full h6_k0.97_h2 {'passed': 0, 'total': 128, 'score': 62.9, 'turns': 32.9}
+  full h6_k0.97_id {'passed': 0, 'total': 128, 'score': 66.9, 'turns': 37.6}
+  full h5_k1.1_h5 {'passed': 0, 'total': 128, 'score': 41.2, 'turns': 26.5}
+  full h6_k0.9_h5 {'passed': 0, 'total': 128, 'score': 48.5, 'turns': 24.4}
+  full h6_k0.94_h1 {'passed': 0, 'total': 128, 'score': 69.6, 'turns': 39.1}
+  full h6_k1.0_id {'passed': 0, 'total': 128, 'score': 53.8, 'turns': 35.8}
+  full h6_k1.03_id {'passed': 0, 'total': 128, 'score': 58.4, 'turns': 36.5}
+  full h6_k1.0_h2 {'passed': 0, 'total': 128, 'score': 52.8, 'turns': 35.8}

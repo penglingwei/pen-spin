@@ -1,0 +1,29 @@
+candidates 27 subset 48
+middle1.03                   passed=26/48 score= 2758.5 turns=1002.3 maxHit=60.0
+ring1.06                     passed=25/48 score= 2687.0 turns=1040.6 maxHit=60.0
+ring106+mid103               passed=24/48 score= 2574.8 turns= 965.9 maxHit=60.0
+thumb1.07                    passed=23/48 score= 2458.9 turns= 914.6 maxHit=60.0
+ring1.04                     passed=21/48 score= 2311.9 turns= 928.9 maxHit=60.0
+index0.97                    passed=20/48 score= 2179.0 turns= 830.9 maxHit=60.0
+thumb1.06                    passed=19/48 score= 2138.8 turns= 921.1 maxHit=60.0
+thumb1.04                    passed=19/48 score= 2133.0 turns= 904.6 maxHit=60.0
+ring1.07                     passed=19/48 score= 2125.4 turns= 868.9 maxHit=60.0
+thumb1.03                    passed=19/48 score= 2112.6 turns= 865.4 maxHit=60.0
+current                      passed=19/48 score= 2090.0 turns= 825.0 maxHit=60.0
+mid103+thumb104              passed=19/48 score= 2085.3 turns= 838.5 maxHit=60.0
+index0.98                    passed=18/48 score= 2054.4 turns= 889.7 maxHit=60.0
+little0.98                   passed=18/48 score= 2027.7 turns= 866.7 maxHit=60.0
+ring1.03                     passed=18/48 score= 2010.2 turns= 820.8 maxHit=60.0
+ring106+thumb104+mid103      passed=17/48 score= 1961.4 turns= 854.4 maxHit=60.0
+middle1.04                   passed=17/48 score= 1936.5 turns= 847.0 maxHit=60.0
+middle1.01                   passed=15/48 score= 1757.0 turns= 813.5 maxHit=60.0
+idx97+mid103                 passed=14/48 score= 1669.0 turns= 746.7 maxHit=60.0
+index0.96                    passed=12/48 score= 1460.9 turns= 696.8 maxHit=60.0
+little0.96                   passed=12/48 score= 1425.9 turns= 622.5 maxHit=60.0
+index1.02                    passed=11/48 score= 1380.5 turns= 703.8 maxHit=60.0
+middle1.0                    passed=11/48 score= 1379.3 turns= 735.9 maxHit=60.0
+little1.02                   passed=10/48 score= 1329.4 turns= 774.8 maxHit=60.0
+idx97+mid103+lit98           passed= 9/48 score= 1135.9 turns= 541.1 maxHit=60.0
+idx97+lit98                  passed= 5/48 score=  820.6 turns= 540.9 maxHit=60.0
+index0.94                    passed= 3/48 score=  568.5 turns= 380.8 maxHit=60.0
+elapsed 132.9s

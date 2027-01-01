@@ -1,0 +1,14 @@
+cells: 1: base:hand-5
+base:hand-5 start: 4 warm candidate(s) + 15 k candidates; subset=48
+  S1 start=warm subset_top=[(0, 249.9, 'warm'), (0, 189.4, 'k=0.98'), (0, 174.6, 'k=0.97')] full={'passed': 3, 'total': 128, 'score': 1075.2, 'turns': 966.1} (26.5s)
+  S2 wide index x1.0914: subset=13/48 score=1583.2 gains=[1.091, 1.02, 1.02, 1.0, 1.0]
+  S2 wide little x1.0404: subset=16/48 score=1871.9 gains=[1.091, 1.04, 1.02, 1.0, 1.0]
+  S2 wide ring x0.9800: subset=17/48 score=1939.4 gains=[1.091, 1.04, 1.02, 0.98, 1.0]
+    S2 wide full={'passed': 43, 'total': 128, 'score': 4956.2, 'turns': 2221.0}
+  S2 wide index x1.0477: subset=22/48 score=2360.1 gains=[1.048, 1.04, 1.02, 0.98, 1.0]
+  S2 wide little x1.0196: subset=22/48 score=2365.9 gains=[1.048, 1.02, 1.02, 0.98, 1.0]
+  S2 wide thumb x0.9800: subset=24/48 score=2536.6 gains=[1.048, 1.02, 1.02, 0.98, 0.98]
+    S2 wide full={'passed': 55, 'total': 128, 'score': 6021.3, 'turns': 2414.4}
+  S2 fine ring x0.9604: subset=26/48 score=2720.6 gains=[1.048, 1.02, 1.02, 0.96, 0.98]
+  S2 done full={'passed': 68, 'total': 128, 'score': 7153.3, 'turns': 2577.2} gains=[1.048, 1.02, 1.02, 0.96, 0.98] scales=[0.97, 0.97, 0.97, 0.97, 0.97, 0.97, 0.97, 0.97] (661.3s)
+base:hand-5 stage global done: {'passed': 68, 'total': 128, 'score': 7153.3, 'turns': 2577.2} (661.4s)

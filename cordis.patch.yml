@@ -1,0 +1,7 @@
+# pen-spin: one Host row (summary + on-demand MuJoCo trajectory) plus one
+# Client half (the right-sidebar "转笔" tab).  No model calls, no tools, no
+# native viewer window.
+- insert:
+    - id: pen-spin
+      name: pen-spin
+      config: {}

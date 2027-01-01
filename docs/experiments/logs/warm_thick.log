@@ -1,0 +1,21 @@
+base lib: [('base', 'hand-1'), ('base', 'hand-2'), ('base', 'hand-3'), ('base', 'hand-4'), ('base', 'hand-5')]
+thick-base:hand-1 n=13 probe_top=[(5, 579.6, 'base_hand-1_h10'), (5, 540.5, 'base_hand-1_h14'), (3, 361.7, 'base_hand-1_h12')] | BEST base_hand-1_h14 full={'passed': 34, 'total': 128, 'score': 3575.9, 'turns': 553.9} (56.4s)
+  SAVED 365b-thick-base-hand1.py
+thick-base:hand-2 n=13 probe_top=[(13, 1321.6, 'base_hand-2_h10'), (11, 1182.8, 'base_same'), (9, 919.5, 'base_hand-2_h14')] | BEST base_hand-2_h10 full={'passed': 55, 'total': 128, 'score': 5614.9, 'turns': 1096.9} (78.3s)
+  SAVED 365b-thick-base-hand2.py
+thick-base:hand-3 n=19 probe_top=[(0, 31.5, 'base_same_h14'), (0, 29.5, 'base_same_h18'), (0, 29.2, 'base_same_h12')] | BEST base_same_h12 full={'passed': 0, 'total': 128, 'score': 121.1, 'turns': 21.0} (46.2s)
+  NO PASS
+thick-base:hand-4 n=14 probe_top=[(9, 955.1, 'base_same_h12'), (3, 358.0, 'base_same_h16'), (2, 329.8, 'base_hand-5')] | BEST base_same_h12 full={'passed': 30, 'total': 128, 'score': 3286.8, 'turns': 667.3} (53.1s)
+  SAVED 365b-thick-base-hand4.py
+thick-base:hand-5 n=13 probe_top=[(15, 1531.2, 'base_hand-5_h10'), (12, 1204.7, 'base_hand-5_h12'), (11, 1104.3, 'base_hand-5_h14')] | BEST base_hand-5_h10 full={'passed': 68, 'total': 128, 'score': 6864.9, 'turns': 1313.2} (83.7s)
+  SAVED 365b-thick-base-hand5.py
+thick-adj:hand-1 n=13 probe_top=[(8, 824.6, 'base_hand-1_h14'), (7, 734.0, 'base_hand-1_h12'), (6, 677.9, 'base_hand-1_h10')] | BEST base_hand-1_h14 full={'passed': 40, 'total': 128, 'score': 4122.8, 'turns': 588.6} (70.4s)
+  SAVED 365b-thick-adj-hand1.py
+thick-adj:hand-2 n=13 probe_top=[(15, 1535.2, 'base_hand-2_h10'), (14, 1402.4, 'base_hand-2_h12'), (11, 1104.5, 'base_hand-2_h14')] | BEST base_hand-2_h12 full={'passed': 66, 'total': 128, 'score': 6634.4, 'turns': 1022.3} (80.2s)
+  SAVED 365b-thick-adj-hand2.py
+thick-adj:hand-3 n=19 probe_top=[(0, 40.2, 'base_same_h14'), (0, 36.2, 'base_same_h10'), (0, 32.9, 'base_hand-2_h14')] | BEST base_same_h14 full={'passed': 0, 'total': 128, 'score': 137.5, 'turns': 20.8} (45.1s)
+  NO PASS
+thick-adj:hand-4 n=14 probe_top=[(3, 348.2, 'base_same'), (2, 272.6, 'base_same_h12'), (1, 193.9, 'base_same_h16')] | BEST base_same full={'passed': 19, 'total': 128, 'score': 2143.1, 'turns': 406.4} (46.4s)
+  SAVED 365b-thick-adj-hand4.py
+thick-adj:hand-5 n=13 probe_top=[(16, 1602.9, 'base_hand-5_h10'), (15, 1570.1, 'base_same'), (12, 1217.0, 'base_hand-5_h12')] | BEST base_same full={'passed': 81, 'total': 128, 'score': 8422.4, 'turns': 2966.2} (94.2s)
+  SAVED 365b-thick-adj-hand5.py

@@ -1,0 +1,7 @@
+# Local runtime: Python venv, trajectory cache, logs
+.runtime/
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+MUJOCO_LOG.TXT

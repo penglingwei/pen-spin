@@ -1,0 +1,30 @@
+step 0.03 b0: keep 9 (best alt 9 b0:b0_base 925.0 vs 925.0)
+step 0.03 b1: keep 10 (best alt 10 b1:b1_base 1040.1 vs 1040.1)
+step 0.03 b2: 11 -> 13 (b2:index0.970) score 1168.9->1347.2 scale=0.9750 bg=[0.97, 1.0, 1.0, 1.0, 1.0]
+step 0.03 b3: 6 -> 8 (b3:scale1.010) score 700.3->887.9 scale=0.9696 bg=[1.0, 1.0, 1.0, 1.0, 1.0]
+step 0.03 b4: keep 10 (best alt 10 b4:b4_base 1058.7 vs 1058.7)
+step 0.03 b5: 4 -> 8 (b5:ring0.970) score 466.4->816.8 scale=0.9500 bg=[1.0, 1.0, 1.0, 0.97, 1.0]
+step 0.03 b6: keep 13 (best alt 13 b6:b6_base 1329.4 vs 1329.4)
+step 0.03 b7: 2 -> 6 (b7:scale1.010) score 248.3->613.9 scale=0.9696 bg=[1.0, 1.0, 1.0, 1.0, 1.0]
+== step 0.03 done: 4/8 buckets improved, 219.0s
+step 0.015 b0: 9 -> 9 (b0:scale1.005) score 925.0->939.4 scale=0.9698 bg=[1.0, 1.0, 1.0, 1.0, 1.0]
+step 0.015 b1: 10 -> 12 (b1:index0.985) score 1040.1->1227.3 scale=0.9750 bg=[0.985, 1.0, 1.0, 1.0, 1.0]
+step 0.015 b2: keep 13 (best alt 13 b2:b2_base 1347.2 vs 1347.2)
+step 0.015 b3: 8 -> 13 (b3:ring1.015) score 887.9->1332.2 scale=0.9696 bg=[1.0, 1.0, 1.0, 1.015, 1.0]
+step 0.015 b4: 10 -> 12 (b4:middle0.985) score 1058.7->1237.6 scale=0.9550 bg=[1.0, 1.0, 0.985, 1.0, 1.0]
+step 0.015 b5: keep 8 (best alt 8 b5:b5_base 816.8 vs 816.8)
+step 0.015 b6: keep 13 (best alt 13 b6:b6_base 1329.4 vs 1329.4)
+step 0.015 b7: 6 -> 8 (b7:ring1.015) score 613.9->815.1 scale=0.9696 bg=[1.0, 1.0, 1.0, 1.015, 1.0]
+== step 0.015 done: 5/8 buckets improved, 271.2s
+step 0.008 b0: 9 -> 10 (b0:little0.992) score 939.4->1015.9 scale=0.9698 bg=[1.0, 0.992, 1.0, 1.0, 1.0]
+step 0.008 b1: keep 12 (best alt 12 b1:b1_base 1227.3 vs 1227.3)
+step 0.008 b2: keep 13 (best alt 13 b2:b2_base 1347.2 vs 1347.2)
+step 0.008 b3: keep 13 (best alt 13 b3:b3_base 1332.2 vs 1332.2)
+step 0.008 b4: 12 -> 12 (b4:thumb+middle0.992) score 1237.6->1239.4 scale=0.9550 bg=[1.0, 1.0, 0.977, 1.0, 0.992]
+step 0.008 b5: keep 8 (best alt 8 b5:b5_base 816.8 vs 816.8)
+step 0.008 b6: keep 13 (best alt 13 b6:b6_base 1329.4 vs 1329.4)
+step 0.008 b7: keep 8 (best alt 8 b7:b7_base 815.1 vs 815.1)
+== step 0.008 done: 2/8 buckets improved, 316.0s
+params: {"scales": [0.9698249999999998, 0.975, 0.975, 0.9696, 0.955, 0.95, 0.965, 0.9696], "gain": {"index": 1.0, "little": 1.0, "middle": 1.02, "ring": 1.06, "thumb": 1.05}, "bucket_gain": [[1.0, 0.992, 1.0, 1.0, 1.0], [0.985, 1.0, 1.0, 1.0, 1.0], [0.97, 1.0, 1.0, 1.0, 1.0], [1.0, 1.0, 1.0, 1.015, 1.0], [1.0, 1.0, 0.97712, 1.0, 0.992], [1.0, 1.0, 1.0, 0.97, 1.0], [1.0, 1.0, 1.0, 1.0, 1.0], [1.0, 1.0, 1.0, 1.015, 1.0]]}
+full-128: {"passed": 89, "score": 9123.15, "turns": 3058.3, "maxHit": 60.0}
+total elapsed 827.5s

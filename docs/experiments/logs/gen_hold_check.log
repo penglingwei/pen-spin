@@ -1,0 +1,10 @@
+base:hand-5 h8 A=90 D=98 E=97
+base:hand-5 h10 A=74 D=84 E=87
+  elapsed 140.0 s
+thick-adj:hand-5 h8 A=85 D=93 E=83
+thick-adj:hand-5 h9 A=85 D=88 E=87
+  elapsed 278.0 s
+base:hand-2 h11 A=67 D=54 E=69
+  elapsed 336.0 s
+thick-base:hand-2 h11 A=64 D=53 E=59
+  elapsed 397.0 s

@@ -1,0 +1,16 @@
+cells: 1: thick-adj:hand-5
+thick-adj:hand-5 resume from stage=global full={'passed': 81, 'total': 128, 'score': 8422.4, 'turns': 2966.2}
+  S3 phase start: {'passed': 81, 'total': 128, 'score': 8422.4, 'turns': 2966.2}
+  S3 round0: limiting phase/trim to 8/32 sub-buckets (earliest fails)
+  S3 round0: 47 fails in 8 sub-buckets
+  S3 round0: applied 5 offsets -> {'passed': 87, 'total': 128, 'score': 9023.1, 'turns': 3161.7} (77.3s)
+  S3 done full={'passed': 87, 'total': 128, 'score': 9023.1, 'turns': 3161.7} (106.7s)
+thick-adj:hand-5 stage phase done: {'passed': 87, 'total': 128, 'score': 9023.1, 'turns': 3161.7} (136.9s)
+  S4 round0: limiting phase/trim to 8/29 sub-buckets (earliest fails)
+  S4 trims round0: 41 fails in 8 sub-buckets
+  S4 round0: changed 6 subs -> {'passed': 97, 'total': 128, 'score': 9976.4, 'turns': 3413.4} (118.7s)
+  S4 round1: limiting phase/trim to 8/26 sub-buckets (earliest fails)
+  S4 trims round1: 31 fails in 8 sub-buckets
+  S4 round1: changed 2 subs -> {'passed': 100, 'total': 128, 'score': 10260.3, 'turns': 3479.4} (200.0s)
+  S4 done full={'passed': 100, 'total': 128, 'score': 10260.3, 'turns': 3479.4} (232.3s)
+thick-adj:hand-5 stage trim done: {'passed': 100, 'total': 128, 'score': 10260.3, 'turns': 3479.4} (369.3s)

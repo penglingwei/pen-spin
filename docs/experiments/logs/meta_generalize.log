@@ -1,0 +1,9 @@
+base:hand-5 [generalize] start=generalized train=384 target=308/384
+  initial train 297/384 (77.3%)
+    hold_bucket (radius 2, holds [7, 8, 9, 11]): chosen [7, 9, 7, 7, 7, 11, 7, 8]; passes 309/384
+  target reached (309/384); stop
+  final train 309/384 (80.5%) targetMet=True
+  guard 90/128 (70.3%)
+  test  202/256 (78.9%)
+  emitted+verified runtime/policies/meta-generalized/365b-hand5.py
+wrote /Users/penglingwei/Documents/heuristic-learning/pen-spin/data/meta-loop-generalize.json; elapsed 597s

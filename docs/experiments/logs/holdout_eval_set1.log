@@ -1,0 +1,12 @@
+base:hand-2 holdout 48/128 (37.5%) | pre-fine 48/128 (37.5%)
+base:hand-4 holdout 18/128 (14.1%) | pre-fine 18/128 (14.1%)
+base:hand-5 holdout 65/128 (50.8%) | pre-fine 65/128 (50.8%)
+thick-base:hand-1 holdout 47/128 (36.7%) | pre-fine 45/128 (35.2%)
+thick-base:hand-2 holdout 54/128 (42.2%) | pre-fine 52/128 (40.6%)
+thick-base:hand-4 holdout 51/128 (39.8%) | pre-fine 49/128 (38.3%)
+thick-base:hand-5 holdout 81/128 (63.3%) | pre-fine 82/128 (64.1%)
+thick-adj:hand-1 holdout 63/128 (49.2%) | pre-fine 61/128 (47.7%)
+thick-adj:hand-2 holdout 67/128 (52.3%) | pre-fine 65/128 (50.8%)
+thick-adj:hand-4 holdout 17/128 (13.3%) | pre-fine 16/128 (12.5%)
+thick-adj:hand-5 holdout 73/128 (57.0%) | pre-fine 73/128 (57.0%)
+done 317.1 s

@@ -1,0 +1,9 @@
+gen0: best=(0, 1.115, 1.115, 0.002) turns=[1.12] hit=[1] hold=6 top3=[1, 0, 0] (16.2s)
+gen1: best=(0, 1.245, 1.245, 0.002) turns=[1.25] hit=[1] hold=6 top3=[1, 1, 0] (53.6s)
+gen2: best=(0, 0.994, 0.994, 0.002) turns=[0.99] hit=[1] hold=6 top3=[0, 0, 0] (63.2s)
+gen3: best=(0, 0.785, 0.785, 0.002) turns=[0.79] hit=[1] hold=8 top3=[0, 0, 0] (104.1s)
+gen4: best=(0, 0.837, 0.837, 0.002) turns=[0.84] hit=[1] hold=6 top3=[0, 0, 0] (120.1s)
+gen5: best=(0, 1.04, 1.04, 0.002) turns=[1.04] hit=[1] hold=6 top3=[1, 0, 0] (137.8s)
+gen6: best=(0, 0.89, 0.89, 0.002) turns=[0.89] hit=[1] hold=8 top3=[0, 0, 0] (152.1s)
+/opt/homebrew/Cellar/python@3.12/3.12.15_1/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

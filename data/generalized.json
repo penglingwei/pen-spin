@@ -1,0 +1,495 @@
+{
+  "generatedAt": "2027-01-01T10:43:54",
+  "description": "Generalization-oriented coarse scripts (no _FINE_PHASE): same coarse params as official checkpoints, hold re-selected on multi-seed validation A+B+C; D+E held out. Official fixed-128 scripts/data remain unchanged in runtime/policies and data/*.json.",
+  "method": "staged hold scan on selection seeds A=845358-845485, B=845486-845613, C=845614-845741 (384 seeds/cell); choose hold maximizing total passes on A+B+C (tie: keep current); test on D=845742-845869, E=845870-845997 (256 seeds/cell). Coarse params (scales/gain/bucket/sub) come from data/hand-policies/*.json with fine_phase removed.",
+  "sets": {
+    "A": "845358-845485",
+    "B": "845486-845613",
+    "C": "845614-845741",
+    "D": "845742-845869",
+    "E": "845870-845997"
+  },
+  "selectionSeeds": 384,
+  "testSeeds": 256,
+  "cells": {
+    "base:hand-2": {
+      "currentHold": 6,
+      "selectedHold": 11,
+      "testedHolds": [
+        6,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "baseline": {
+        "A": 48,
+        "B": 51,
+        "C": 49,
+        "D": 46,
+        "E": 43
+      },
+      "generalized": {
+        "A": 67,
+        "B": 65,
+        "C": 65,
+        "D": 54,
+        "E": 69
+      },
+      "selection": {
+        "base": 148,
+        "gen": 197,
+        "total": 384
+      },
+      "test": {
+        "base": 89,
+        "gen": 123,
+        "total": 256
+      },
+      "script": "runtime/policies/generalized/365b-hand2.py",
+      "note": "hold 11 improves every set; hold 10/14 also beat baseline; h11 selected on A+B+C (197 vs 177/109)."
+    },
+    "base:hand-4": {
+      "currentHold": 14,
+      "selectedHold": 14,
+      "testedHolds": [
+        6,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        24
+      ],
+      "baseline": {
+        "A": 19,
+        "B": 13,
+        "C": 18,
+        "D": 17,
+        "E": 23
+      },
+      "generalized": {
+        "A": 19,
+        "B": 13,
+        "C": 18,
+        "D": 17,
+        "E": 23
+      },
+      "selection": {
+        "base": 50,
+        "gen": 50,
+        "total": 384
+      },
+      "test": {
+        "base": 40,
+        "gen": 40,
+        "total": 256
+      },
+      "script": "runtime/policies/generalized/365b-hand4.py"
+    },
+    "base:hand-5": {
+      "currentHold": 6,
+      "selectedHold": 7,
+      "testedHolds": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        14
+      ],
+      "baseline": {
+        "A": 65,
+        "B": 50,
+        "C": 67,
+        "D": 59,
+        "E": 73
+      },
+      "generalized": {
+        "A": 102,
+        "B": 97,
+        "C": 98,
+        "D": 102,
+        "E": 96
+      },
+      "selection": {
+        "base": 182,
+        "gen": 297,
+        "total": 384
+      },
+      "test": {
+        "base": 132,
+        "gen": 198,
+        "total": 256
+      },
+      "script": "runtime/policies/generalized/365b-hand5.py",
+      "note": "big win: hold 7 gives 102/128 on A and 102/128 on D; holds 7-10 all >> hold 6; k scan around 0.97 found 0.97 best (B: 97)."
+    },
+    "thick-base:hand-1": {
+      "currentHold": 14,
+      "selectedHold": 14,
+      "testedHolds": [
+        6,
+        10,
+        12,
+        14
+      ],
+      "baseline": {
+        "A": 45,
+        "B": 41,
+        "C": 48,
+        "D": 43,
+        "E": 53
+      },
+      "generalized": {
+        "A": 45,
+        "B": 41,
+        "C": 48,
+        "D": 43,
+        "E": 53
+      },
+      "selection": {
+        "base": 134,
+        "gen": 134,
+        "total": 384
+      },
+      "test": {
+        "base": 96,
+        "gen": 96,
+        "total": 256
+      },
+      "script": "runtime/policies/generalized/365b-thick-base-hand1.py"
+    },
+    "thick-base:hand-2": {
+      "currentHold": 10,
+      "selectedHold": 11,
+      "testedHolds": [
+        8,
+        9,
+        10,
+        11,
+        12,
+        13,
+        14
+      ],
+      "baseline": {
+        "A": 52,
+        "B": 53,
+        "C": 62,
+        "D": 50,
+        "E": 49
+      },
+      "generalized": {
+        "A": 64,
+        "B": 59,
+        "C": 59,
+        "D": 53,
+        "E": 59
+      },
+      "selection": {
+        "base": 167,
+        "gen": 182,
+        "total": 384
+      },
+      "test": {
+        "base": 99,
+        "gen": 112,
+        "total": 256
+      },
+      "script": "runtime/policies/generalized/365b-thick-base-hand2.py",
+      "note": "hold 11 selected on A+B+C (182 vs h12 179); h12 is stronger on D+E (124 vs 112) — selection/test disagreement of a few seeds."
+    },
+    "thick-base:hand-4": {
+      "currentHold": 12,
+      "selectedHold": 12,
+      "testedHolds": [
+        6,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        24
+      ],
+      "baseline": {
+        "A": 49,
+        "B": 33,
+        "C": 24,
+        "D": 38,
+        "E": 31
+      },
+      "generalized": {
+        "A": 49,
+        "B": 33,
+        "C": 24,
+        "D": 38,
+        "E": 31
+      },
+      "selection": {
+        "base": 106,
+        "gen": 106,
+        "total": 384
+      },
+      "test": {
+        "base": 69,
+        "gen": 69,
+        "total": 256
+      },
+      "script": "runtime/policies/generalized/365b-thick-base-hand4.py"
+    },
+    "thick-base:hand-5": {
+      "currentHold": 10,
+      "selectedHold": 9,
+      "testedHolds": [
+        8,
+        9,
+        10,
+        12,
+        14
+      ],
+      "baseline": {
+        "A": 82,
+        "B": 82,
+        "C": 75,
+        "D": 80,
+        "E": 83
+      },
+      "generalized": {
+        "A": 84,
+        "B": 80,
+        "C": 79,
+        "D": 93,
+        "E": 78
+      },
+      "selection": {
+        "base": 239,
+        "gen": 243,
+        "total": 384
+      },
+      "test": {
+        "base": 163,
+        "gen": 171,
+        "total": 256
+      },
+      "script": "runtime/policies/generalized/365b-thick-base-hand5.py",
+      "note": "hold 9 selected on A+B+C (243 vs h10 239; A+B tied 164-164); h9 beats h10 on D+E (171 vs 163)."
+    },
+    "thick-adj:hand-1": {
+      "currentHold": 14,
+      "selectedHold": 14,
+      "testedHolds": [
+        6,
+        10,
+        12,
+        14
+      ],
+      "baseline": {
+        "A": 61,
+        "B": 53,
+        "C": 62,
+        "D": 56,
+        "E": 63
+      },
+      "generalized": {
+        "A": 61,
+        "B": 53,
+        "C": 62,
+        "D": 56,
+        "E": 63
+      },
+      "selection": {
+        "base": 176,
+        "gen": 176,
+        "total": 384
+      },
+      "test": {
+        "base": 119,
+        "gen": 119,
+        "total": 256
+      },
+      "script": "runtime/policies/generalized/365b-thick-adj-hand1.py"
+    },
+    "thick-adj:hand-2": {
+      "currentHold": 12,
+      "selectedHold": 12,
+      "testedHolds": [
+        6,
+        10,
+        12,
+        14
+      ],
+      "baseline": {
+        "A": 65,
+        "B": 80,
+        "C": 79,
+        "D": 72,
+        "E": 78
+      },
+      "generalized": {
+        "A": 65,
+        "B": 80,
+        "C": 79,
+        "D": 72,
+        "E": 78
+      },
+      "selection": {
+        "base": 224,
+        "gen": 224,
+        "total": 384
+      },
+      "test": {
+        "base": 150,
+        "gen": 150,
+        "total": 256
+      },
+      "script": "runtime/policies/generalized/365b-thick-adj-hand2.py"
+    },
+    "thick-adj:hand-4": {
+      "currentHold": 14,
+      "selectedHold": 14,
+      "testedHolds": [
+        6,
+        10,
+        12,
+        14,
+        16,
+        18,
+        20,
+        24
+      ],
+      "baseline": {
+        "A": 16,
+        "B": 9,
+        "C": 12,
+        "D": 17,
+        "E": 16
+      },
+      "generalized": {
+        "A": 16,
+        "B": 9,
+        "C": 12,
+        "D": 17,
+        "E": 16
+      },
+      "selection": {
+        "base": 37,
+        "gen": 37,
+        "total": 384
+      },
+      "test": {
+        "base": 33,
+        "gen": 33,
+        "total": 256
+      },
+      "script": "runtime/policies/generalized/365b-thick-adj-hand4.py"
+    },
+    "thick-adj:hand-5": {
+      "currentHold": 6,
+      "selectedHold": 8,
+      "testedHolds": [
+        6,
+        7,
+        8,
+        9,
+        10,
+        12,
+        14
+      ],
+      "baseline": {
+        "A": 73,
+        "B": 58,
+        "C": 58,
+        "D": 65,
+        "E": 79
+      },
+      "generalized": {
+        "A": 85,
+        "B": 86,
+        "C": 85,
+        "D": 93,
+        "E": 83
+      },
+      "selection": {
+        "base": 189,
+        "gen": 256,
+        "total": 384
+      },
+      "test": {
+        "base": 144,
+        "gen": 176,
+        "total": 256
+      },
+      "script": "runtime/policies/generalized/365b-thick-adj-hand5.py",
+      "note": "big win: hold 8 selected on A+B+C (256 vs h9 252); h8/h9/h10 all beat h6; D+E 176 vs 144."
+    }
+  },
+  "summary": {
+    "perSet": {
+      "A": {
+        "base": 575,
+        "gen": 657,
+        "total": 1408,
+        "baseRate": 0.4084,
+        "genRate": 0.4666
+      },
+      "B": {
+        "base": 523,
+        "gen": 616,
+        "total": 1408,
+        "baseRate": 0.3714,
+        "genRate": 0.4375
+      },
+      "C": {
+        "base": 554,
+        "gen": 629,
+        "total": 1408,
+        "baseRate": 0.3935,
+        "genRate": 0.4467
+      },
+      "D": {
+        "base": 543,
+        "gen": 638,
+        "total": 1408,
+        "baseRate": 0.3857,
+        "genRate": 0.4531
+      },
+      "E": {
+        "base": 591,
+        "gen": 649,
+        "total": 1408,
+        "baseRate": 0.4197,
+        "genRate": 0.4609
+      }
+    },
+    "selection": {
+      "base": 1652,
+      "gen": 1902,
+      "total": 4224,
+      "baseRate": 0.3911,
+      "genRate": 0.4503
+    },
+    "test": {
+      "base": 1134,
+      "gen": 1287,
+      "total": 2816,
+      "baseRate": 0.4027,
+      "genRate": 0.457
+    },
+    "all": {
+      "base": 2786,
+      "gen": 3189,
+      "total": 7040,
+      "baseRate": 0.3957,
+      "genRate": 0.453
+    },
+    "note": "Official fixed-128 seeds T=845230-845357 were used to train the original coarse params; A/B/C/D/E were not used for the original training. A/B/C were used for hold selection here; D/E are untouched test sets. Overall unseen test (D+E) average 40.3% -> 45.7%; best cell base:hand-5 51.6% -> 77.3%. 80% on unseen seeds is not reached; hand-3 remains 0 and is out of scope."
+  },
+  "tool": "runtime/generalize_hands.py",
+  "trace": "staged hold scan; see docs/EXPERIMENTS.md §13",
+  "evaluation": "D verified with: runtime/eval_holdout.py --scripts-dir runtime/policies/generalized --start 845742 --count 128 (matches report: 638/1408); E from same params/model eval."
+}

@@ -1,0 +1,6 @@
+found passes: [] (5.4s)
+best per target: {845272: (14.0, 27.7, 5), 845230: (3.9, 8.9, 51), 845303: (6.7, 13.3, 70), 845282: (9.6, 19.8, 64)}
+  candidate full: {'passed': 0, 'total': 128, 'score': 274.0, 'turns': 237.9} gains [1.02, 1.03, 1.02, 1.01, 0.94] phase {0, 43}
+  candidate full: {'passed': 0, 'total': 128, 'score': 46.7, 'turns': 20.9} gains [1.01, 1.03, 1.02, 1.03, 1.03] phase {0}
+  candidate full: {'passed': 0, 'total': 128, 'score': 177.6, 'turns': 139.4} gains [1.01, 1.04, 1.03, 0.99, 0.99] phase {0}
+  candidate full: {'passed': 0, 'total': 128, 'score': 98.4, 'turns': 49.9} gains [1.07, 0.96, 1.04, 1.03, 0.98] phase {0}

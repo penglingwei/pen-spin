@@ -1,0 +1,16 @@
+ring1.05+thumb1.05+middle1.02              passed= 53 score= 5832.8 turns= 2319.5 maxHit=60.0
+ring1.05+thumb1.05+index0.97               passed= 48 score= 5419.9 turns= 2296.4 maxHit=60.0
+ring1.06+thumb1.05                         passed= 45 score= 5046.4 turns= 2091.6 maxHit=60.0
+ring1.05+thumb1.04                         passed= 44 score= 4987.7 turns= 2098.3 maxHit=60.0
+ring1.04+thumb1.05                         passed= 41 score= 4706.4 turns= 2041.3 maxHit=60.0
+ring1.05+thumb1.05+little0.98              passed= 39 score= 4504.0 turns= 1991.5 maxHit=60.0
+ring1.05+thumb1.06                         passed= 34 score= 4073.6 turns= 1904.0 maxHit=60.0
+ring1.05+middle0.98                        passed= 33 score= 3863.2 turns= 1697.7 maxHit=60.0
+ring1.05+thumb1.05                         passed= 32 score= 3943.7 turns= 1957.6 maxHit=60.0
+ring1.05+thumb1.05+middle0.98              passed= 24 score= 3151.0 turns= 1677.8 maxHit=60.0
+ring1.05+thumb1.05+index1.02               passed= 24 score= 3108.4 turns= 1575.4 maxHit=60.0
+ring1.05+little0.98                        passed= 17 score= 2365.5 turns= 1357.7 maxHit=60.0
+ring1.05+index0.97                         passed= 16 score= 2362.0 turns= 1451.1 maxHit=60.0
+ring1.05+little1.02                        passed= 12 score= 1950.7 turns= 1293.4 maxHit=60.0
+ring1.06+thumb1.06+middle0.98              passed= 10 score= 1754.0 turns= 1200.7 maxHit=60.0
+elapsed 168.3s

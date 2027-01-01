@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Pen spin",
+    "description": "Right-sidebar pen-spin tab: evaluation and 3D replay of the 365-byte scripted pen-spinning policy. See pass rate, effective turns, first touch and floor-hit time for 3 policies x 128 drops; click any seed to replay the pen and its 23-body hand skeleton from the MuJoCo CPU simulation, and open the native live MuJoCo window for comparison. Includes a rule-compliance audit and the 365b.py source. Open it from the right-sidebar guide or the + tab menu. No model calls, no tools, no data sent."
+  }
+}

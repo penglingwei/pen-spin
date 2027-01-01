@@ -1,0 +1,5 @@
+single-seed top: [(0.59, 'sin34_f4'), (0.46, 'sin157_f4'), (0.4, 'sin92_f4'), (0.38, 'sin224_f3'), (0.38, 'sin20_f2'), (0.37, 'sin278_f1'), (0.36, 'sin77_f3'), (0.35, 'sin232_f3')] (16.9s)
+probe16 top: [(0, 25.2, 'sin20_f2'), (0, 13.1, 'sin158_f1'), (0, 10.5, 'sin92_f4'), (0, 8.1, 'sin34_f4'), (0, 6.8, 'sin214_f4'), (0, 6.5, 'sin45_f1')]
+  full sin20_f2 {'passed': 0, 'total': 128, 'score': 172.7, 'turns': 19.2}
+  full sin158_f1 {'passed': 0, 'total': 128, 'score': 95.5, 'turns': 19.3}
+  full sin92_f4 {'passed': 0, 'total': 128, 'score': 70.2, 'turns': 21.2}

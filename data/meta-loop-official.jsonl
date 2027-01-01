@@ -1,0 +1,68 @@
+{"at": "2027-01-01T11:19:19", "cell": "base:hand-4", "mode": "official", "msg": "base:hand-4 [official] start=coarse train=128 target=102/128"}
+{"at": "2027-01-01T11:19:34", "cell": "base:hand-4", "mode": "official", "msg": "  initial train 27/128 (21.1%)"}
+{"at": "2027-01-01T11:20:28", "cell": "base:hand-4", "mode": "official", "msg": "    hold_global: h6=0 h7=0 h8=0 h9=1 h10=1 h11=0 h12=8 h14=27 -> h14"}
+{"at": "2027-01-01T11:20:28", "cell": "base:hand-4", "mode": "official", "msg": "  S5 fine: 124 fine buckets, 99 with failures (103 failing-bucket seeds); scanning offsets"}
+{"at": "2027-01-01T11:20:44", "cell": "base:hand-4", "mode": "official", "msg": "    fine offsets 2/48: solved 12 buckets, 87 pending, 16.3s"}
+{"at": "2027-01-01T11:21:07", "cell": "base:hand-4", "mode": "official", "msg": "    fine offsets 4/48: solved 36 buckets, 63 pending, 38.8s"}
+{"at": "2027-01-01T11:21:19", "cell": "base:hand-4", "mode": "official", "msg": "    fine offsets 6/48: solved 51 buckets, 48 pending, 51.5s"}
+{"at": "2027-01-01T11:21:23", "cell": "base:hand-4", "mode": "official", "msg": "    fine offsets 8/48: solved 54 buckets, 45 pending, 55.6s"}
+{"at": "2027-01-01T11:21:32", "cell": "base:hand-4", "mode": "official", "msg": "    fine offsets 10/48: solved 64 buckets, 35 pending, 64.2s"}
+{"at": "2027-01-01T11:21:40", "cell": "base:hand-4", "mode": "official", "msg": "    fine offsets 12/48: solved 72 buckets, 27 pending, 72.7s"}
+{"at": "2027-01-01T11:21:44", "cell": "base:hand-4", "mode": "official", "msg": "    fine offsets 14/48: solved 77 buckets, 22 pending, 76.6s"}
+{"at": "2027-01-01T11:21:49", "cell": "base:hand-4", "mode": "official", "msg": "    fine offsets 16/48: solved 79 buckets, 20 pending, 81.5s"}
+{"at": "2027-01-01T11:21:52", "cell": "base:hand-4", "mode": "official", "msg": "    fine offsets 18/48: solved 80 buckets, 19 pending, 84.4s"}
+{"at": "2027-01-01T11:21:55", "cell": "base:hand-4", "mode": "official", "msg": "    fine offsets 20/48: solved 83 buckets, 16 pending, 87.3s"}
+{"at": "2027-01-01T11:22:00", "cell": "base:hand-4", "mode": "official", "msg": "    fine offsets 22/48: solved 83 buckets, 16 pending, 92.0s"}
+{"at": "2027-01-01T11:22:05", "cell": "base:hand-4", "mode": "official", "msg": "    fine offsets 24/48: solved 84 buckets, 15 pending, 97.0s"}
+{"at": "2027-01-01T11:22:09", "cell": "base:hand-4", "mode": "official", "msg": "    fine offsets 26/48: solved 85 buckets, 14 pending, 101.6s"}
+{"at": "2027-01-01T11:22:13", "cell": "base:hand-4", "mode": "official", "msg": "    fine offsets 28/48: solved 85 buckets, 14 pending, 105.6s"}
+{"at": "2027-01-01T11:22:17", "cell": "base:hand-4", "mode": "official", "msg": "    fine offsets 30/48: solved 86 buckets, 13 pending, 109.6s"}
+{"at": "2027-01-01T11:22:20", "cell": "base:hand-4", "mode": "official", "msg": "    fine offsets 32/48: solved 87 buckets, 12 pending, 111.9s"}
+{"at": "2027-01-01T11:22:23", "cell": "base:hand-4", "mode": "official", "msg": "    fine offsets 34/48: solved 87 buckets, 12 pending, 114.9s"}
+{"at": "2027-01-01T11:22:25", "cell": "base:hand-4", "mode": "official", "msg": "    fine offsets 36/48: solved 88 buckets, 11 pending, 117.4s"}
+{"at": "2027-01-01T11:22:28", "cell": "base:hand-4", "mode": "official", "msg": "    fine offsets 38/48: solved 89 buckets, 10 pending, 120.0s"}
+{"at": "2027-01-01T11:22:29", "cell": "base:hand-4", "mode": "official", "msg": "    fine offsets 40/48: solved 89 buckets, 10 pending, 121.2s"}
+{"at": "2027-01-01T11:22:30", "cell": "base:hand-4", "mode": "official", "msg": "    fine offsets 42/48: solved 89 buckets, 10 pending, 122.0s"}
+{"at": "2027-01-01T11:22:32", "cell": "base:hand-4", "mode": "official", "msg": "    fine offsets 44/48: solved 89 buckets, 10 pending, 124.4s"}
+{"at": "2027-01-01T11:22:32", "cell": "base:hand-4", "mode": "official", "msg": "    fine offsets 46/48: solved 89 buckets, 10 pending, 124.5s"}
+{"at": "2027-01-01T11:22:35", "cell": "base:hand-4", "mode": "official", "msg": "    fine offsets 48/48: solved 89 buckets, 10 pending, 126.8s"}
+{"at": "2027-01-01T11:23:09", "cell": "base:hand-4", "mode": "official", "msg": "  S5 fine: 99 bucket offsets applied; full pass 27 -> 118 (161.5s)"}
+{"at": "2027-01-01T11:23:09", "cell": "base:hand-4", "mode": "official", "msg": "  target reached (118/128); stop"}
+{"at": "2027-01-01T11:23:09", "cell": "base:hand-4", "mode": "official", "msg": "  final train 118/128 (92.2%) targetMet=True"}
+{"at": "2027-01-01T11:23:48", "cell": "base:hand-4", "mode": "official", "msg": "  guard 49/384 (12.8%)"}
+{"at": "2027-01-01T11:24:17", "cell": "base:hand-4", "mode": "official", "msg": "  test  42/256 (16.4%)"}
+{"at": "2027-01-01T11:24:17", "cell": "base:hand-4", "mode": "official", "msg": "  emitted+verified runtime/policies/meta-official/365b-hand4.py"}
+{"at": "2027-01-01T11:24:17", "cell": "thick-base:hand-4", "mode": "official", "msg": "thick-base:hand-4 [official] start=coarse train=128 target=102/128"}
+{"at": "2027-01-01T11:24:36", "cell": "thick-base:hand-4", "mode": "official", "msg": "  initial train 48/128 (37.5%)"}
+{"at": "2027-01-01T11:25:58", "cell": "thick-base:hand-4", "mode": "official", "msg": "    hold_global: h6=1 h7=0 h8=0 h9=1 h10=4 h11=43 h12=48 h14=23 -> h12"}
+{"at": "2027-01-01T11:25:59", "cell": "thick-base:hand-4", "mode": "official", "msg": "  S5 fine: 124 fine buckets, 79 with failures (81 failing-bucket seeds); scanning offsets"}
+{"at": "2027-01-01T11:26:15", "cell": "thick-base:hand-4", "mode": "official", "msg": "    fine offsets 2/48: solved 25 buckets, 54 pending, 16.9s"}
+{"at": "2027-01-01T11:26:28", "cell": "thick-base:hand-4", "mode": "official", "msg": "    fine offsets 4/48: solved 48 buckets, 31 pending, 29.8s"}
+{"at": "2027-01-01T11:26:33", "cell": "thick-base:hand-4", "mode": "official", "msg": "    fine offsets 6/48: solved 58 buckets, 21 pending, 34.4s"}
+{"at": "2027-01-01T11:26:35", "cell": "thick-base:hand-4", "mode": "official", "msg": "    fine offsets 8/48: solved 59 buckets, 20 pending, 36.7s"}
+{"at": "2027-01-01T11:26:38", "cell": "thick-base:hand-4", "mode": "official", "msg": "    fine offsets 10/48: solved 63 buckets, 16 pending, 39.8s"}
+{"at": "2027-01-01T11:26:42", "cell": "thick-base:hand-4", "mode": "official", "msg": "    fine offsets 12/48: solved 67 buckets, 12 pending, 43.9s"}
+{"at": "2027-01-01T11:26:44", "cell": "thick-base:hand-4", "mode": "official", "msg": "    fine offsets 14/48: solved 68 buckets, 11 pending, 45.9s"}
+{"at": "2027-01-01T11:26:45", "cell": "thick-base:hand-4", "mode": "official", "msg": "    fine offsets 16/48: solved 68 buckets, 11 pending, 46.5s"}
+{"at": "2027-01-01T11:26:47", "cell": "thick-base:hand-4", "mode": "official", "msg": "    fine offsets 18/48: solved 68 buckets, 11 pending, 48.8s"}
+{"at": "2027-01-01T11:26:49", "cell": "thick-base:hand-4", "mode": "official", "msg": "    fine offsets 20/48: solved 70 buckets, 9 pending, 50.8s"}
+{"at": "2027-01-01T11:26:52", "cell": "thick-base:hand-4", "mode": "official", "msg": "    fine offsets 22/48: solved 71 buckets, 8 pending, 53.8s"}
+{"at": "2027-01-01T11:26:54", "cell": "thick-base:hand-4", "mode": "official", "msg": "    fine offsets 24/48: solved 73 buckets, 6 pending, 55.7s"}
+{"at": "2027-01-01T11:26:55", "cell": "thick-base:hand-4", "mode": "official", "msg": "    fine offsets 26/48: solved 73 buckets, 6 pending, 56.9s"}
+{"at": "2027-01-01T11:26:56", "cell": "thick-base:hand-4", "mode": "official", "msg": "    fine offsets 28/48: solved 73 buckets, 6 pending, 57.2s"}
+{"at": "2027-01-01T11:26:57", "cell": "thick-base:hand-4", "mode": "official", "msg": "    fine offsets 30/48: solved 74 buckets, 5 pending, 58.6s"}
+{"at": "2027-01-01T11:26:57", "cell": "thick-base:hand-4", "mode": "official", "msg": "    fine offsets 32/48: solved 74 buckets, 5 pending, 58.6s"}
+{"at": "2027-01-01T11:27:00", "cell": "thick-base:hand-4", "mode": "official", "msg": "    fine offsets 34/48: solved 74 buckets, 5 pending, 61.2s"}
+{"at": "2027-01-01T11:27:01", "cell": "thick-base:hand-4", "mode": "official", "msg": "    fine offsets 36/48: solved 74 buckets, 5 pending, 62.6s"}
+{"at": "2027-01-01T11:27:02", "cell": "thick-base:hand-4", "mode": "official", "msg": "    fine offsets 38/48: solved 74 buckets, 5 pending, 63.4s"}
+{"at": "2027-01-01T11:27:02", "cell": "thick-base:hand-4", "mode": "official", "msg": "    fine offsets 40/48: solved 74 buckets, 5 pending, 63.5s"}
+{"at": "2027-01-01T11:27:02", "cell": "thick-base:hand-4", "mode": "official", "msg": "    fine offsets 42/48: solved 74 buckets, 5 pending, 63.8s"}
+{"at": "2027-01-01T11:27:02", "cell": "thick-base:hand-4", "mode": "official", "msg": "    fine offsets 44/48: solved 74 buckets, 5 pending, 63.8s"}
+{"at": "2027-01-01T11:27:02", "cell": "thick-base:hand-4", "mode": "official", "msg": "    fine offsets 46/48: solved 74 buckets, 5 pending, 63.8s"}
+{"at": "2027-01-01T11:27:02", "cell": "thick-base:hand-4", "mode": "official", "msg": "    fine offsets 48/48: solved 74 buckets, 5 pending, 63.9s"}
+{"at": "2027-01-01T11:27:39", "cell": "thick-base:hand-4", "mode": "official", "msg": "  S5 fine: 78 bucket offsets applied; full pass 48 -> 123 (100.4s)"}
+{"at": "2027-01-01T11:27:39", "cell": "thick-base:hand-4", "mode": "official", "msg": "  target reached (123/128); stop"}
+{"at": "2027-01-01T11:27:39", "cell": "thick-base:hand-4", "mode": "official", "msg": "  final train 123/128 (96.1%) targetMet=True"}
+{"at": "2027-01-01T11:28:29", "cell": "thick-base:hand-4", "mode": "official", "msg": "  guard 110/384 (28.6%)"}
+{"at": "2027-01-01T11:28:59", "cell": "thick-base:hand-4", "mode": "official", "msg": "  test  71/256 (27.7%)"}
+{"at": "2027-01-01T11:28:59", "cell": "thick-base:hand-4", "mode": "official", "msg": "  emitted+verified runtime/policies/meta-official/365b-thick-base-hand4.py"}

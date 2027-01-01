@@ -1,0 +1,10 @@
+=== base:hand-4 hold=14 L=112 T=15 cands=[0, 6, 12, 15, 18, 24, 30, 36, 42] sel_n=24 test_n=24
+  per-cand sel {0: 3, 6: 0, 12: 2, 15: 2, 18: 7, 24: 1, 30: 1, 36: 1, 42: 2}
+  per-cand test {0: 0, 6: 2, 12: 2, 15: 3, 18: 3, 24: 3, 30: 3, 36: 2, 42: 2}
+  baseline(continuous) sel 2 test 3; oracle union sel 11 test 10
+  top stumps (sel_score, feat, th, low_off, high_off): [(8, 'tilt', np.float64(0.019), 0, 18), (8, 'tilt', np.float64(0.011), 24, 18), (8, 'tilt', np.float64(0.011), 12, 18), (8, 'z', np.float64(0.187), 18, 24), (8, 'z', np.float64(0.187), 18, 12)]
+    test rule tilt>0.019?18:0 -> 3/24
+    test rule tilt>0.011?18:24 -> 3/24
+  elapsed 166 s
+/opt/homebrew/Cellar/python@3.12/3.12.15_1/Frameworks/Python.framework/Versions/3.12/lib/python3.12/multiprocessing/resource_tracker.py:279: UserWarning: resource_tracker: There appear to be 6 leaked semaphore objects to clean up at shutdown
+  warnings.warn('resource_tracker: There appear to be %d '

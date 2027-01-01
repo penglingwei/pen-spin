@@ -1,0 +1,8 @@
+{"at": "2027-01-01T11:29:13", "cell": "base:hand-5", "mode": "generalize", "msg": "base:hand-5 [generalize] start=generalized train=384 target=308/384"}
+{"at": "2027-01-01T11:30:43", "cell": "base:hand-5", "mode": "generalize", "msg": "  initial train 297/384 (77.3%)"}
+{"at": "2027-01-01T11:37:39", "cell": "base:hand-5", "mode": "generalize", "msg": "    hold_bucket (radius 2, holds [7, 8, 9, 11]): chosen [7, 9, 7, 7, 7, 11, 7, 8]; passes 309/384"}
+{"at": "2027-01-01T11:37:39", "cell": "base:hand-5", "mode": "generalize", "msg": "  target reached (309/384); stop"}
+{"at": "2027-01-01T11:37:39", "cell": "base:hand-5", "mode": "generalize", "msg": "  final train 309/384 (80.5%) targetMet=True"}
+{"at": "2027-01-01T11:38:07", "cell": "base:hand-5", "mode": "generalize", "msg": "  guard 90/128 (70.3%)"}
+{"at": "2027-01-01T11:39:10", "cell": "base:hand-5", "mode": "generalize", "msg": "  test  202/256 (78.9%)"}
+{"at": "2027-01-01T11:39:10", "cell": "base:hand-5", "mode": "generalize", "msg": "  emitted+verified runtime/policies/meta-generalized/365b-hand5.py"}

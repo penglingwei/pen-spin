@@ -1,0 +1,15 @@
+base:hand-2 cur=6 h6=48 h10=57 h12=54 h14=57
+base:hand-4 cur=14 h6=0 h10=0 h12=9 h14=19
+base:hand-5 cur=6 h6=65 h10=74 h12=62 h14=67
+thick-base:hand-1 cur=14 h6=3 h10=34 h12=40 h14=45
+thick-base:hand-2 cur=10 h6=49 h10=52 h12=58 h14=57
+thick-base:hand-4 cur=12 h6=2 h10=4 h12=49 h14=22
+thick-base:hand-5 cur=10 h6=20 h10=82 h12=67 h14=67
+thick-adj:hand-1 cur=14 h6=27 h10=39 h12=55 h14=61
+thick-adj:hand-2 cur=12 h6=43 h10=62 h12=65 h14=66
+thick-adj:hand-4 cur=14 h6=1 h10=3 h12=9 h14=16
+thick-adj:hand-5 cur=6 h6=73 h10=72 h12=67 h14=65
+h=6: A avg 23.5%
+h=10: A avg 34.0%
+h=12: A avg 38.0%
+h=14: A avg 38.5%

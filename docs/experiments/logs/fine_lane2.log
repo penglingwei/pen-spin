@@ -1,0 +1,126 @@
+cells: 5: thick-base:hand-4, thick-base:hand-5, thick-adj:hand-1, thick-adj:hand-2, thick-adj:hand-4
+  S5 fine: 124 fine buckets, 79 with failures (81 failing-bucket seeds); scanning offsets
+    fine offsets 2/48: solved 25 buckets, 54 pending, 25.9s
+    fine offsets 4/48: solved 48 buckets, 31 pending, 45.3s
+    fine offsets 6/48: solved 58 buckets, 21 pending, 52.4s
+    fine offsets 8/48: solved 59 buckets, 20 pending, 54.9s
+    fine offsets 10/48: solved 63 buckets, 16 pending, 59.6s
+    fine offsets 12/48: solved 67 buckets, 12 pending, 64.8s
+    fine offsets 14/48: solved 68 buckets, 11 pending, 67.2s
+    fine offsets 16/48: solved 68 buckets, 11 pending, 67.9s
+    fine offsets 18/48: solved 68 buckets, 11 pending, 70.5s
+    fine offsets 20/48: solved 70 buckets, 9 pending, 72.8s
+    fine offsets 22/48: solved 71 buckets, 8 pending, 76.6s
+    fine offsets 24/48: solved 73 buckets, 6 pending, 79.1s
+    fine offsets 26/48: solved 73 buckets, 6 pending, 80.7s
+    fine offsets 28/48: solved 73 buckets, 6 pending, 81.1s
+    fine offsets 30/48: solved 74 buckets, 5 pending, 82.8s
+    fine offsets 32/48: solved 74 buckets, 5 pending, 82.8s
+    fine offsets 34/48: solved 74 buckets, 5 pending, 85.6s
+    fine offsets 36/48: solved 74 buckets, 5 pending, 87.1s
+    fine offsets 38/48: solved 74 buckets, 5 pending, 88.0s
+    fine offsets 40/48: solved 74 buckets, 5 pending, 88.0s
+    fine offsets 42/48: solved 74 buckets, 5 pending, 88.4s
+    fine offsets 44/48: solved 74 buckets, 5 pending, 88.4s
+    fine offsets 46/48: solved 74 buckets, 5 pending, 88.5s
+    fine offsets 48/48: solved 74 buckets, 5 pending, 88.5s
+  S5 fine: 78 bucket offsets applied; full pass 48 -> 123 (152.6s)
+thick-base:hand-4 fine phase done: {'passed': 123, 'total': 128, 'score': 12306.2, 'turns': 1883.4} (181.7s)
+  S5 fine: 124 fine buckets, 39 with failures (40 failing-bucket seeds); scanning offsets
+    fine offsets 2/48: solved 27 buckets, 12 pending, 17.3s
+    fine offsets 4/48: solved 34 buckets, 5 pending, 21.8s
+    fine offsets 6/48: solved 34 buckets, 5 pending, 23.5s
+    fine offsets 8/48: solved 34 buckets, 5 pending, 23.7s
+    fine offsets 10/48: solved 35 buckets, 4 pending, 25.6s
+    fine offsets 12/48: solved 35 buckets, 4 pending, 27.6s
+    fine offsets 14/48: solved 35 buckets, 4 pending, 27.6s
+    fine offsets 16/48: solved 36 buckets, 3 pending, 29.3s
+    fine offsets 18/48: solved 37 buckets, 2 pending, 32.8s
+    fine offsets 20/48: solved 37 buckets, 2 pending, 36.3s
+    fine offsets 22/48: solved 38 buckets, 1 pending, 40.0s
+    fine offsets 24/48: solved 38 buckets, 1 pending, 40.0s
+    fine offsets 26/48: solved 38 buckets, 1 pending, 40.1s
+    fine offsets 28/48: solved 38 buckets, 1 pending, 40.1s
+    fine offsets 30/48: solved 38 buckets, 1 pending, 40.1s
+    fine offsets 32/48: solved 38 buckets, 1 pending, 40.1s
+    fine offsets 34/48: solved 38 buckets, 1 pending, 40.2s
+    fine offsets 36/48: solved 38 buckets, 1 pending, 40.2s
+    fine offsets 38/48: solved 38 buckets, 1 pending, 40.2s
+    fine offsets 40/48: solved 38 buckets, 1 pending, 40.2s
+    fine offsets 42/48: solved 38 buckets, 1 pending, 40.2s
+    fine offsets 44/48: solved 38 buckets, 1 pending, 40.3s
+    fine offsets 46/48: solved 38 buckets, 1 pending, 40.3s
+    fine offsets 48/48: solved 38 buckets, 1 pending, 40.3s
+  S5 fine: 39 bucket offsets applied; full pass 89 -> 127 (97.9s)
+thick-base:hand-5 fine phase done: {'passed': 127, 'total': 128, 'score': 12700.2, 'turns': 2352.2} (152.2s)
+  S5 fine: 124 fine buckets, 65 with failures (69 failing-bucket seeds); scanning offsets
+    fine offsets 2/48: solved 27 buckets, 38 pending, 31.1s
+    fine offsets 4/48: solved 47 buckets, 18 pending, 52.2s
+    fine offsets 6/48: solved 54 buckets, 11 pending, 60.7s
+    fine offsets 8/48: solved 57 buckets, 8 pending, 66.0s
+    fine offsets 10/48: solved 57 buckets, 8 pending, 70.7s
+    fine offsets 12/48: solved 57 buckets, 8 pending, 76.5s
+    fine offsets 14/48: solved 59 buckets, 6 pending, 81.4s
+    fine offsets 16/48: solved 59 buckets, 6 pending, 85.8s
+    fine offsets 18/48: solved 59 buckets, 6 pending, 88.5s
+    fine offsets 20/48: solved 59 buckets, 6 pending, 92.9s
+    fine offsets 22/48: solved 59 buckets, 6 pending, 94.4s
+    fine offsets 24/48: solved 59 buckets, 6 pending, 98.4s
+    fine offsets 26/48: solved 60 buckets, 5 pending, 101.9s
+    fine offsets 28/48: solved 60 buckets, 5 pending, 104.6s
+    fine offsets 30/48: solved 60 buckets, 5 pending, 104.6s
+    fine offsets 32/48: solved 60 buckets, 5 pending, 106.6s
+    fine offsets 34/48: solved 61 buckets, 4 pending, 108.0s
+    fine offsets 36/48: solved 61 buckets, 4 pending, 108.3s
+    fine offsets 38/48: solved 61 buckets, 4 pending, 110.1s
+    fine offsets 40/48: solved 61 buckets, 4 pending, 110.3s
+    fine offsets 42/48: solved 61 buckets, 4 pending, 114.4s
+    fine offsets 44/48: solved 61 buckets, 4 pending, 119.3s
+    fine offsets 46/48: solved 61 buckets, 4 pending, 121.8s
+    fine offsets 48/48: solved 61 buckets, 4 pending, 124.5s
+  S5 fine: 65 bucket offsets applied; full pass 61 -> 124 (202.8s)
+thick-adj:hand-1 fine phase done: {'passed': 124, 'total': 128, 'score': 12403.7, 'turns': 1633.9} (249.1s)
+  S5 fine: 124 fine buckets, 39 with failures (41 failing-bucket seeds); scanning offsets
+    fine offsets 2/48: solved 20 buckets, 19 pending, 20.8s
+    fine offsets 4/48: solved 33 buckets, 6 pending, 29.2s
+    fine offsets 6/48: solved 35 buckets, 4 pending, 33.1s
+    fine offsets 8/48: solved 35 buckets, 4 pending, 33.2s
+    fine offsets 10/48: solved 35 buckets, 4 pending, 33.3s
+    fine offsets 12/48: solved 36 buckets, 3 pending, 35.3s
+    fine offsets 14/48: solved 37 buckets, 2 pending, 37.0s
+    fine offsets 16/48: solved 37 buckets, 2 pending, 37.0s
+    fine offsets 18/48: solved 37 buckets, 2 pending, 37.1s
+    fine offsets 20/48: solved 37 buckets, 2 pending, 38.1s
+    fine offsets 22/48: solved 38 buckets, 1 pending, 39.7s
+    fine offsets 24/48: solved 38 buckets, 1 pending, 39.7s
+    fine offsets 26/48: solved 38 buckets, 1 pending, 39.8s
+    fine offsets 28/48: solved 39 buckets, 0 pending, 41.3s
+  S5 fine: 39 bucket offsets applied; full pass 89 -> 128 (101.0s)
+thick-adj:hand-2 fine phase done: {'passed': 128, 'total': 128, 'score': 12800.0, 'turns': 1967.6} (163.1s)
+  S5 fine: 124 fine buckets, 92 with failures (96 failing-bucket seeds); scanning offsets
+    fine offsets 2/48: solved 13 buckets, 79 pending, 33.0s
+    fine offsets 4/48: solved 30 buckets, 62 pending, 71.0s
+    fine offsets 6/48: solved 42 buckets, 50 pending, 94.8s
+    fine offsets 8/48: solved 46 buckets, 46 pending, 106.6s
+    fine offsets 10/48: solved 52 buckets, 40 pending, 120.1s
+    fine offsets 12/48: solved 62 buckets, 30 pending, 139.7s
+    fine offsets 14/48: solved 64 buckets, 28 pending, 146.5s
+    fine offsets 16/48: solved 64 buckets, 28 pending, 152.3s
+    fine offsets 18/48: solved 68 buckets, 24 pending, 158.2s
+    fine offsets 20/48: solved 70 buckets, 22 pending, 162.1s
+    fine offsets 22/48: solved 72 buckets, 20 pending, 167.2s
+    fine offsets 24/48: solved 73 buckets, 19 pending, 175.5s
+    fine offsets 26/48: solved 77 buckets, 15 pending, 183.5s
+    fine offsets 28/48: solved 77 buckets, 15 pending, 188.6s
+    fine offsets 30/48: solved 79 buckets, 13 pending, 197.6s
+    fine offsets 32/48: solved 81 buckets, 11 pending, 203.7s
+    fine offsets 34/48: solved 81 buckets, 11 pending, 210.1s
+    fine offsets 36/48: solved 81 buckets, 11 pending, 215.6s
+    fine offsets 38/48: solved 82 buckets, 10 pending, 218.2s
+    fine offsets 40/48: solved 83 buckets, 9 pending, 220.8s
+    fine offsets 42/48: solved 84 buckets, 8 pending, 225.1s
+    fine offsets 44/48: solved 84 buckets, 8 pending, 227.8s
+    fine offsets 46/48: solved 84 buckets, 8 pending, 227.9s
+    fine offsets 48/48: solved 84 buckets, 8 pending, 228.0s
+  S5 fine: 92 bucket offsets applied; full pass 33 -> 120 (293.3s)
+thick-adj:hand-4 fine phase done: {'passed': 120, 'total': 128, 'score': 12060.9, 'turns': 1618.1} (327.3s)

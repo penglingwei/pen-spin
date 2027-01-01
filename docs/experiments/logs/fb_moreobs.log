@@ -1,0 +1,12 @@
+=== base:hand-4 SEL=96 TEST=64 T=15 CANDS=[0, 6, 12, 15, 18, 24, 30, 36, 42] [118s]
+  per-cand SEL {0: 12, 6: 2, 12: 8, 15: 8, 18: 17, 24: 8, 30: 9, 36: 4, 42: 8}
+  per-cand TEST {0: 4, 6: 8, 12: 6, 15: 10, 18: 7, 24: 10, 30: 8, 36: 6, 42: 4}
+  baseline SEL 8/96 TEST 10/64 | oracle SEL 41/96 TEST 31/64
+  eye            best test=10/64 (k=5, sel=41/96) | k1:sel 41 test 8; k3:sel 41 test 9; k5:sel 41 test 10; k9:sel 41 test 9; k15:sel 41 test 9; k25:sel 41 test 10
+  true_eye       best test=10/64 (k=25, sel=41/96) | k1:sel 41 test 6; k3:sel 41 test 8; k5:sel 41 test 8; k9:sel 41 test 8; k15:sel 41 test 9; k25:sel 41 test 10
+  avg4           best test=12/64 (k=15, sel=41/96) | k1:sel 41 test 6; k3:sel 41 test 7; k5:sel 41 test 8; k9:sel 41 test 8; k15:sel 41 test 12; k25:sel 41 test 8
+  avg16          best test=9/64 (k=15, sel=41/96) | k1:sel 41 test 7; k3:sel 41 test 6; k5:sel 41 test 5; k9:sel 41 test 7; k15:sel 41 test 9; k25:sel 41 test 9
+  traj           best test=11/64 (k=1, sel=41/96) | k1:sel 41 test 11; k3:sel 41 test 11; k5:sel 41 test 8; k9:sel 41 test 8; k15:sel 41 test 9; k25:sel 41 test 8
+  eye+traj       best test=11/64 (k=3, sel=41/96) | k1:sel 41 test 7; k3:sel 41 test 11; k5:sel 41 test 6; k9:sel 41 test 7; k15:sel 41 test 8; k25:sel 41 test 8
+  true_eye+traj  best test=9/64 (k=1, sel=41/96) | k1:sel 41 test 9; k3:sel 41 test 9; k5:sel 41 test 5; k9:sel 41 test 7; k15:sel 41 test 9; k25:sel 41 test 7
+elapsed 118 s

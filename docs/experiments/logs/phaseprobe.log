@@ -1,0 +1,10 @@
+hand-3 probe_top: [(0, 31.9, 7), (0, 29.5, 24), (0, 25.9, 0), (0, 25.8, 14), (0, 25.5, 26)] (28.1s)
+  full 7 {'passed': 0, 'total': 128, 'score': 84.1, 'turns': 24.1}
+  full 24 {'passed': 0, 'total': 128, 'score': 67.1, 'turns': 19.3}
+  full 0 {'passed': 0, 'total': 128, 'score': 89.5, 'turns': 30.8}
+  full 14 {'passed': 0, 'total': 128, 'score': 75.6, 'turns': 17.6}
+hand-4 probe_top: [(0, 105.2, 0), (0, 92.9, 7), (0, 85.4, 11), (0, 81.5, 19), (0, 74.4, 9)] (27.0s)
+  full 0 {'passed': 0, 'total': 128, 'score': 519.0, 'turns': 489.9}
+  full 7 {'passed': 0, 'total': 128, 'score': 330.8, 'turns': 287.4}
+  full 11 {'passed': 0, 'total': 128, 'score': 213.6, 'turns': 158.8}
+  full 19 {'passed': 0, 'total': 128, 'score': 221.6, 'turns': 183.5}

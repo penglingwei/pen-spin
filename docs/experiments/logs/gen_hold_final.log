@@ -1,0 +1,6 @@
+base hand-5 h7[C=98,D=102,E=96] h8[C=93,D=98,E=97] (169s)
+thick-adj hand-5 h7[C=76] h8[C=85] h9[C=77] (245s)
+thick-base hand-5 h9[C=79,D=93,E=78] (329s)
+thick-adj hand-4 h14[C=12,D=17,E=16] h16[C=8,D=18,E=16] (397s)
+base hand-2 h10[C=57] h11[C=65] (439s)
+thick-base hand-2 h10[C=62] h11[C=59] h12[C=62] (506s)

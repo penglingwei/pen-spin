@@ -1,0 +1,4 @@
+  S2 random: probe_top=[(0, 21.6), (0, 19.1), (0, 18.5), (0, 16.7)] full_best={'passed': 0, 'total': 128, 'score': 85.2, 'turns': 27.5} scales=[1.04, 1.04, 1.04, 1.04, 1.04, 1.04, 1.04, 1.04] gains=[1.07, 1.09, 0.824, 0.904, 0.918]
+== base:hand-3 random result {'passed': 0, 'total': 128, 'score': 85.2, 'turns': 27.5} (101.0s)
+  S2 random: probe_top=[(0, 63.7), (0, 52.5), (0, 32.2), (0, 30.7)] full_best={'passed': 0, 'total': 128, 'score': 339.5, 'turns': 279.0} scales=[0.94, 0.94, 0.94, 0.94, 0.94, 0.94, 0.94, 0.94] gains=[1.049, 0.929, 1.075, 0.928, 1.02]
+== base:hand-4 random result {'passed': 0, 'total': 128, 'score': 339.5, 'turns': 279.0} (90.3s)

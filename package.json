@@ -1,0 +1,49 @@
+{
+  "name": "pen-spin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Right-sidebar pen-spin tab: 3 policies x 128 drops of the 365-byte scripted pen-spinning policy from beating-neural-nets/unitree, with a 3D MuJoCo replay of the pen and hand skeleton, seed grid, live MuJoCo window button, and a rule-compliance audit of the policy.",
+  "type": "module",
+  "main": "index.js",
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "cordis.patch.yml",
+    "runtime/simulate.py",
+    "runtime/viewer.py",
+    "runtime/scene.npz",
+    "runtime/policies",
+    "data/summary.json",
+    "data/policies.json",
+    "locale/*.json",
+    "icon.svg",
+    "README.md",
+    "test"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.2"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-locale",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  },
+  "scripts": {
+    "test": "node test/run.mjs",
+    "summary": ".runtime/venv/bin/python runtime/simulate.py summary --workers 8 --out data/summary.json"
+  }
+}

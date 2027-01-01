@@ -1,0 +1,18 @@
+cells: 14: base:hand-2, base:hand-5, base:hand-4, base:hand-3, thick-base:hand-1, thick-base:hand-2, thick-base:hand-3, thick-base:hand-4, thick-base:hand-5, thick-adj:hand-1, thick-adj:hand-2, thick-adj:hand-3, thick-adj:hand-4, thick-adj:hand-5
+base:hand-3: skip apply (checkpoint has 0 passes)
+thick-base:hand-3: skip apply (no checkpoint)
+thick-adj:hand-3: skip apply (no checkpoint)
+official eval for 11 cell(s)...
+  official base:hand-2 = 56/128 (43.8%)
+  official base:hand-5 = 74/128 (57.8%)
+  official base:hand-4 = 22/128 (17.2%)
+  official thick-base:hand-1 = 44/128 (34.4%)
+  official thick-base:hand-2 = 73/128 (57.0%)
+  official thick-base:hand-4 = 40/128 (31.2%)
+  official thick-base:hand-5 = 78/128 (60.9%)
+  official thick-adj:hand-1 = 47/128 (36.7%)
+  official thick-adj:hand-2 = 76/128 (59.4%)
+  official thick-adj:hand-4 = 27/128 (21.1%)
+  official thick-adj:hand-5 = 100/128 (78.1%)
+applied official rows to data/robustness.json, data/summary.json, data/policies.json
+apply done in 261.1s

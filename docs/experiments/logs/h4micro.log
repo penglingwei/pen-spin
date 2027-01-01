@@ -1,0 +1,14 @@
+target 845272: 870 candidates, 0 passes (34.0s)
+top5: [('base', 29.1, 56.9, 0), ('rand2', 21.7, 42.8, 0), ('rand2', 20.9, 41.4, 0), ('g2-0.020', 20.4, 40.1, 0), ('rand2', 19.7, 38.9, 0)]
+  full base {'passed': 0, 'total': 128, 'score': 519.0, 'turns': 489.9} gains [1.02, 1.02, 1.02, 1.0, 1.0] k 0.97 ph 0
+  full rand2 {'passed': 0, 'total': 128, 'score': 440.2, 'turns': 426.1} gains [1.02, 1.02, 1.02, 0.99, 1.0] k 0.97 ph 38
+  full rand2 {'passed': 0, 'total': 128, 'score': 533.0, 'turns': 505.7} gains [1.02, 1.02, 1.02, 0.98, 1.0] k 0.97 ph 35
+  full g2-0.020 {'passed': 0, 'total': 128, 'score': 358.4, 'turns': 303.2} gains [1.02, 1.02, 1.0, 1.0, 1.0] k 0.97 ph 0
+  full rand2 {'passed': 0, 'total': 128, 'score': 304.1, 'turns': 265.8} gains [1.02, 0.994, 1.02, 1.0, 1.0] k 0.969 ph 0
+  full rand2 {'passed': 0, 'total': 128, 'score': 432.5, 'turns': 380.4} gains [1.02, 1.02, 1.02, 1.0, 1.0] k 0.97 ph 0
+  full rand2 {'passed': 0, 'total': 128, 'score': 518.2, 'turns': 479.5} gains [1.02, 1.02, 1.02, 1.0, 1.0] k 0.97 ph 0
+  full rand2 {'passed': 0, 'total': 128, 'score': 518.3, 'turns': 478.9} gains [1.02, 1.02, 1.02, 1.0, 1.0] k 0.97 ph 0
+  full ph44 {'passed': 0, 'total': 128, 'score': 527.9, 'turns': 489.6} gains [1.02, 1.02, 1.02, 1.0, 1.0] k 0.97 ph 44
+  full g3-0.020 {'passed': 0, 'total': 128, 'score': 532.2, 'turns': 522.5} gains [1.02, 1.02, 1.02, 0.98, 1.0] k 0.97 ph 0
+  full bg2f3-0.020 {'passed': 0, 'total': 128, 'score': 479.6, 'turns': 443.4} gains [1.02, 1.02, 1.02, 1.0, 1.0] k 0.97 ph 0
+  full rand2 {'passed': 0, 'total': 128, 'score': 507.2, 'turns': 451.7} gains [1.02, 1.02, 1.02, 1.0, 1.0] k 0.97 ph 0

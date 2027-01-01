@@ -1,0 +1,13 @@
+base:hand-2  A(val) 48/128 (37.5%)  D(test) 46/128 (35.9%)
+base:hand-4  A(val) 19/128 (14.8%)  D(test) 17/128 (13.3%)
+base:hand-5  A(val) 65/128 (50.8%)  D(test) 59/128 (46.1%)
+thick-base:hand-1  A(val) 45/128 (35.2%)  D(test) 43/128 (33.6%)
+thick-base:hand-2  A(val) 52/128 (40.6%)  D(test) 50/128 (39.1%)
+thick-base:hand-4  A(val) 49/128 (38.3%)  D(test) 38/128 (29.7%)
+thick-base:hand-5  A(val) 82/128 (64.1%)  D(test) 80/128 (62.5%)
+thick-adj:hand-1  A(val) 61/128 (47.7%)  D(test) 56/128 (43.8%)
+thick-adj:hand-2  A(val) 65/128 (50.8%)  D(test) 72/128 (56.2%)
+thick-adj:hand-4  A(val) 16/128 (12.5%)  D(test) 17/128 (13.3%)
+thick-adj:hand-5  A(val) 73/128 (57.0%)  D(test) 65/128 (50.8%)
+A avg 40.8 done 307.2
+D avg 38.6 done 307.2

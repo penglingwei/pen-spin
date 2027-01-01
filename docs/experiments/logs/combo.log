@@ -1,0 +1,13 @@
+r106_t105_m102             passed= 64/128 score= 6846.0 turns= 2562.6 maxHit=60.0
+r106_t107_m103             passed= 64/128 score= 6797.2 turns= 2490.9 maxHit=60.0
+r107_t105_m103             passed= 59/128 score= 6359.0 turns= 2440.8 maxHit=60.0
+r106_t105_m103             passed= 59/128 score= 6326.8 turns= 2347.5 maxHit=60.0
+r106_t106_m103             passed= 57/128 score= 6191.6 turns= 2427.0 maxHit=60.0
+r105_t105_m103             passed= 55/128 score= 6064.8 turns= 2415.7 maxHit=60.0
+r105_t106_m103             passed= 53/128 score= 5844.2 turns= 2376.9 maxHit=60.0
+r105_t107_m102             passed= 50/128 score= 5525.4 turns= 2216.4 maxHit=60.0
+r106_t105_m103_lit98       passed= 48/128 score= 5338.3 turns= 2145.9 maxHit=60.0
+r105_t105_m103_idx98       passed= 47/128 score= 5326.6 turns= 2276.3 maxHit=60.0
+r106_t104_m103             passed= 40/128 score= 4652.5 turns= 2076.1 maxHit=60.0
+r106_t105_m103_idx97       passed= 34/128 score= 4066.0 turns= 1871.1 maxHit=60.0
+elapsed 172.3s
